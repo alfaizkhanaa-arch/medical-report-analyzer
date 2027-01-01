@@ -1,0 +1,299 @@
+[
+  {
+    "timestamp": "2026-09-16T11:28:55.232489",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured information from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a qualified healthcare professional."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-09-16T11:41:31.904957",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-09-16T12:00:33.246144",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-09-16T12:14:32.525813",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-09-21T11:37:36.845282",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-09-21T11:38:17.465712",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": null,
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "The provided document contains no recognizable patient details, test results, diagnoses, or treatment information.",
+      "health_score": 0,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-09-21T11:38:57.267230",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-09-21T11:39:17.828462",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-09-28T13:22:35.776769",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-09-28T13:27:47.611589",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-11-05T00:24:59.909493",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-12-15T13:45:52.650489",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  },
+  {
+    "timestamp": "2026-12-15T13:52:21.805936",
+    "patient_name": "Unknown",
+    "analysis": {
+      "patient_info": {
+        "name": "Unknown",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "Could not extract structured data from this report.",
+      "health_score": 50,
+      "test_results": [],
+      "disease_risks": [],
+      "medicines": [],
+      "doctor_notes": [],
+      "recommendations": [
+        "Please consult a doctor for proper analysis."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  }
+]

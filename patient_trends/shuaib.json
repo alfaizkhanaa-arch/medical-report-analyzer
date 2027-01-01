@@ -1,0 +1,662 @@
+[
+  {
+    "timestamp": "2026-09-16T11:19:33.239002",
+    "patient_name": "Shuaib",
+    "analysis": {
+      "patient_info": {
+        "name": "Shuaib",
+        "age": "26 Years",
+        "gender": "Male",
+        "blood_group": "B+ve"
+      },
+      "summary": "Shuaib, a 26-year-old male, presents with a low-grade fever, cold, mild headache, body ache, fatigue, and loss of appetite. Examination shows stable vitals and mild throat congestion, and he is diagnosed with a simple viral fever with upper respiratory tract infection. Symptomatic treatment and supportive care have been prescribed.",
+      "health_score": 0,
+      "test_results": [],
+      "disease_risks": [
+        {
+          "disease": "Simple Viral Fever with Upper Respiratory Tract Infection",
+          "risk_level": "Low",
+          "reason": "Self‑limiting viral infection with mild symptoms"
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "dosage": "500 mg",
+          "frequency": "as needed for fever >100°F, max 3 per day",
+          "purpose": "antipyretic and analgesic"
+        },
+        {
+          "name": "Cetirizine",
+          "dosage": "10 mg",
+          "frequency": "once at bedtime",
+          "purpose": "antihistamine for allergy symptoms"
+        },
+        {
+          "name": "Vitamin C + Zinc",
+          "dosage": "combined tablet",
+          "frequency": "once daily after food",
+          "purpose": "immune support"
+        },
+        {
+          "name": "Alex Cough Syrup",
+          "dosage": "5 ml",
+          "frequency": "twice daily",
+          "purpose": "cough relief"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Diagnosed with Simple Viral Fever with Upper Respiratory Tract Infection",
+          "date": "2026-09-15",
+          "doctor_name": "Dr. A. Sharma"
+        }
+      ],
+      "recommendations": [
+        "Take complete rest for 2-3 days",
+        "Drink warm water; avoid cold drinks and ice‑cream",
+        "Do steam inhalation twice daily",
+        "Eat light, home‑cooked food",
+        "Wear mask if going out",
+        "Continue ORS / warm fluids and stay well hydrated"
+      ],
+      "follow_up_date": "2026-09-18",
+      "emergency_flags": [
+        "Fever >101°F persists",
+        "Breathlessness",
+        "Chest pain",
+        "Rash appearance"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-09-16T11:24:22.399217",
+    "patient_name": "Shuaib",
+    "analysis": {
+      "patient_info": {
+        "name": "Shuaib",
+        "age": "26 Years",
+        "gender": "Male",
+        "blood_group": "B+ve"
+      },
+      "summary": "Shuaib, a 26-year-old male, presented with low-grade fever, cold, mild headache, body ache, fatigue, and loss of appetite. Examination showed mild throat congestion but otherwise stable vitals, leading to a diagnosis of simple viral fever with upper respiratory tract infection. Supportive care with antipyretics, antihistamines, vitamins, and symptomatic measures was prescribed.",
+      "health_score": 0,
+      "test_results": [],
+      "disease_risks": [
+        {
+          "disease": "Simple Viral Fever with Upper Respiratory Tract Infection",
+          "risk_level": "Low",
+          "reason": "Typical self‑limiting viral illness; complications are uncommon in a healthy adult."
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Paracetamol 500mg tablet",
+          "dosage": "500mg",
+          "frequency": null,
+          "purpose": "Fever and body aches"
+        },
+        {
+          "name": "Cetirizine 10mg tablet",
+          "dosage": "10mg",
+          "frequency": "once at bedtime",
+          "purpose": "Allergy symptom relief"
+        },
+        {
+          "name": "Vitamin C + Zinc tablet",
+          "dosage": "combined formulation",
+          "frequency": "once daily after food",
+          "purpose": "Immune support"
+        },
+        {
+          "name": "Alex Cough syrup",
+          "dosage": "5ml",
+          "frequency": "twice daily",
+          "purpose": "Cough relief"
+        },
+        {
+          "name": "ORS / Warm fluids",
+          "dosage": "plenty of fluids",
+          "frequency": "as needed",
+          "purpose": "Hydration"
+        },
+        {
+          "name": "Paracetamol 500mg tablet (SOS)",
+          "dosage": "500mg",
+          "frequency": "as needed for fever >100°F, max 3 per day",
+          "purpose": "Fever control"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Simple Viral Fever with Upper Respiratory Tract Infection",
+          "date": "2026-09-15",
+          "doctor_name": "Dr. A. Sharma"
+        }
+      ],
+      "recommendations": [
+        "Take complete rest for 2-3 days",
+        "Drink warm water, avoid cold drinks / ice-cream",
+        "Do steam inhalation twice daily",
+        "Eat light, home-cooked food",
+        "Wear mask if going out",
+        "Continue ORS / warm fluids",
+        "Review after 3 days; seek immediate care if fever >101°F persists, breathlessness, chest pain, or rash appears"
+      ],
+      "follow_up_date": "2026-09-18",
+      "emergency_flags": [
+        "Fever >101°F persists",
+        "Breathlessness",
+        "Chest pain",
+        "Rash"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-09-16T11:30:15.541465",
+    "patient_name": "Shuaib",
+    "analysis": {
+      "patient_info": {
+        "name": "Shuaib",
+        "age": "26 Years",
+        "gender": "Male",
+        "blood_group": "B+ve"
+      },
+      "summary": "Shuaib, a 26-year-old male, presented with mild fever, cold, headache, body ache, fatigue and loss of appetite. Examination showed stable vitals and mild throat congestion, leading to a diagnosis of simple viral fever with upper respiratory tract infection. Supportive care and symptomatic medicines were prescribed.",
+      "health_score": 0,
+      "test_results": [],
+      "disease_risks": [
+        {
+          "disease": "Simple Viral Fever with Upper Respiratory Tract Infection",
+          "risk_level": "Low",
+          "reason": "Mild symptoms, stable vital signs, and no alarming features"
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "dosage": "500 mg",
+          "frequency": "as needed for fever, max 3 tablets per day",
+          "purpose": "Fever reduction"
+        },
+        {
+          "name": "Cetirizine",
+          "dosage": "10 mg",
+          "frequency": "1 tablet at bedtime",
+          "purpose": "Allergy / symptom relief"
+        },
+        {
+          "name": "Vitamin C + Zinc",
+          "dosage": "1 tablet",
+          "frequency": "once daily after food",
+          "purpose": "Immune support"
+        },
+        {
+          "name": "Alex Cough Syrup",
+          "dosage": "5 ml",
+          "frequency": "twice daily",
+          "purpose": "Cough relief"
+        },
+        {
+          "name": "ORS / Warm fluids",
+          "dosage": "plenty of fluids",
+          "frequency": "continue as needed",
+          "purpose": "Hydration"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Diagnosis: Simple Viral Fever with Upper Respiratory Tract Infection",
+          "date": "2026-09-15",
+          "doctor_name": "Dr. A. Sharma"
+        }
+      ],
+      "recommendations": [
+        "Take complete rest for 2-3 days",
+        "Drink warm water; avoid cold drinks and ice-cream",
+        "Do steam inhalation twice daily",
+        "Eat light, home-cooked food",
+        "Wear a mask if going out"
+      ],
+      "follow_up_date": "2026-09-18",
+      "emergency_flags": [
+        "Fever >101°F persists",
+        "Breathlessness",
+        "Chest pain",
+        "Rash appearance"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-09-16T11:31:08.829915",
+    "patient_name": "Shuaib",
+    "analysis": {
+      "patient_info": {
+        "name": "Shuaib",
+        "age": "26 Years",
+        "gender": "Male",
+        "blood_group": "B+ve"
+      },
+      "summary": "Shuaib, a 26-year-old male, presented with low‑grade fever, cold, mild headache, body ache, fatigue and loss of appetite. Examination was normal and he was diagnosed with a simple viral fever with upper respiratory tract infection. Supportive care and symptomatic medicines were prescribed.",
+      "health_score": 0,
+      "test_results": [
+        {
+          "test_name": "Temperature",
+          "value": "100.2",
+          "unit": "°F",
+          "normal_range": "97-99°F",
+          "status": "High"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "value": "122/86",
+          "unit": "mmHg",
+          "normal_range": "90/60-120/80 mmHg",
+          "status": "High"
+        },
+        {
+          "test_name": "Pulse",
+          "value": "90",
+          "unit": "bpm",
+          "normal_range": "60-100 bpm",
+          "status": "Normal"
+        },
+        {
+          "test_name": "SpO2",
+          "value": "96",
+          "unit": "%",
+          "normal_range": "95-100%",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Weight",
+          "value": "67",
+          "unit": "kg",
+          "normal_range": "Adult range varies",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Height",
+          "value": "174",
+          "unit": "cm",
+          "normal_range": "Adult range varies",
+          "status": "Normal"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Simple Viral Fever with Upper Respiratory Tract Infection",
+          "risk_level": "Low",
+          "reason": "Self‑limiting viral illness in a healthy adult with no comorbidities"
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "dosage": "500 mg",
+          "frequency": "Take 1 tablet SOS if fever >100°F, max 3 per day, for 3 days",
+          "purpose": "Fever and pain relief"
+        },
+        {
+          "name": "Cetirizine",
+          "dosage": "10 mg",
+          "frequency": "1 tablet at bedtime for 3 days",
+          "purpose": "Allergy symptom relief"
+        },
+        {
+          "name": "Vitamin C + Zinc",
+          "dosage": "1 tablet",
+          "frequency": "Once daily after food for 5 days",
+          "purpose": "Immune support"
+        },
+        {
+          "name": "Alex Cough Syrup",
+          "dosage": "5 ml",
+          "frequency": "Twice daily for 3 days",
+          "purpose": "Cough relief"
+        },
+        {
+          "name": "ORS / Warm fluids",
+          "dosage": "As needed",
+          "frequency": "Plenty of fluids continuously",
+          "purpose": "Hydration"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Simple Viral Fever with Upper Respiratory Tract Infection",
+          "date": "15-09-2026",
+          "doctor_name": "Dr. A. Sharma"
+        }
+      ],
+      "recommendations": [
+        "Take complete rest for 2-3 days",
+        "Drink warm water, avoid cold drinks / ice-cream",
+        "Do steam inhalation twice daily",
+        "Eat light, home-cooked food",
+        "Wear mask if going out"
+      ],
+      "follow_up_date": "18-09-2026",
+      "emergency_flags": [
+        "Fever >101°F persists",
+        "Breathlessness",
+        "Chest pain",
+        "Rash appears"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-09-16T11:31:39.930996",
+    "patient_name": "Shuaib",
+    "analysis": {
+      "patient_info": {
+        "name": "Shuaib",
+        "age": "26 Years",
+        "gender": "Male",
+        "blood_group": "B+ve"
+      },
+      "summary": "Patient Shuaib, a 26‑year‑old male, presented with a low‑grade fever, cold, mild headache, and body aches. He was diagnosed with a simple viral fever and upper respiratory tract infection and prescribed symptomatic treatment. Follow‑up is recommended in 3 days, with urgent care advised if fever exceeds 101°F or new symptoms develop.",
+      "health_score": 0,
+      "test_results": [],
+      "disease_risks": [
+        {
+          "disease": "Severe viral infection complications",
+          "risk_level": "High",
+          "reason": "Fever >101°F, breathlessness, chest pain, or rash may indicate complications."
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Paracetamol 500mg",
+          "dosage": "500mg",
+          "frequency": "As needed up to 3 times daily if fever >100°F",
+          "purpose": "Fever reduction"
+        },
+        {
+          "name": "Cetirizine 10mg",
+          "dosage": "10mg",
+          "frequency": "1 tab at bedtime",
+          "purpose": "Allergy symptom relief"
+        },
+        {
+          "name": "Vitamin C + Zinc",
+          "dosage": "1 tab",
+          "frequency": "Daily after food",
+          "purpose": "Immune support"
+        },
+        {
+          "name": "Alex Cough Syrup",
+          "dosage": "5ml",
+          "frequency": "Twice daily",
+          "purpose": "Cough relief"
+        },
+        {
+          "name": "ORS / Warm fluids",
+          "dosage": "Plenty of fluids",
+          "frequency": "As needed",
+          "purpose": "Hydration"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Review after 3 days. If fever >101°F persists, breathlessness, chest pain, or rash appears, visit clinic immediately.",
+          "date": "15-09-2026",
+          "doctor_name": "Dr. A. Sharma"
+        }
+      ],
+      "recommendations": [
+        "Take complete rest for 2-3 days",
+        "Drink warm water, avoid cold drinks / ice-cream",
+        "Do steam inhalation twice daily",
+        "Eat light, home‑cooked food",
+        "Wear mask if going out"
+      ],
+      "follow_up_date": "18-09-2026",
+      "emergency_flags": [
+        "Fever >101°F persists",
+        "Breathlessness",
+        "Chest pain",
+        "Rash"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-11-05T00:25:42.186973",
+    "patient_name": "Shuaib",
+    "analysis": {
+      "patient_info": {
+        "name": "Shuaib",
+        "age": "26",
+        "gender": "Male",
+        "blood_group": "B+ve"
+      },
+      "summary": "Shuaib, a 26‑year‑old male, presents with a low‑grade fever (100.2°F), cold, mild headache, body aches, fatigue and loss of appetite. Examination is unremarkable except for mild throat congestion, and he is diagnosed with a simple viral fever with upper respiratory tract infection. He has been prescribed symptomatic treatment and advised rest and close monitoring.",
+      "health_score": 78,
+      "test_results": [
+        {
+          "test_name": "Temperature",
+          "value": "100.2",
+          "unit": "°F",
+          "normal_range": "97‑99°F",
+          "status": "High"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "value": "122/86",
+          "unit": "mmHg",
+          "normal_range": "90/60‑120/80 mmHg",
+          "status": "High"
+        },
+        {
+          "test_name": "Pulse",
+          "value": "90",
+          "unit": "bpm",
+          "normal_range": "60‑100 bpm",
+          "status": "Normal"
+        },
+        {
+          "test_name": "SpO2",
+          "value": "96",
+          "unit": "%",
+          "normal_range": "95‑100%",
+          "status": "Normal"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Viral fever with upper respiratory tract infection",
+          "risk_level": "Low",
+          "reason": "Patient is young, vitals are stable, and there are no signs of bacterial infection or respiratory compromise."
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Paracetamol 500mg",
+          "dosage": "500 mg tablet",
+          "frequency": "Take 1 tablet as needed for fever >100°F, max 3 per day; continue for 3 days",
+          "purpose": "Fever and pain relief"
+        },
+        {
+          "name": "Cetirizine 10mg",
+          "dosage": "10 mg tablet",
+          "frequency": "1 tablet at bedtime for 3 days",
+          "purpose": "Antihistamine for cold symptoms"
+        },
+        {
+          "name": "Vitamin C + Zinc",
+          "dosage": "1 tablet",
+          "frequency": "Once daily after food for 5 days",
+          "purpose": "Immune support"
+        },
+        {
+          "name": "Alex Cough Syrup",
+          "dosage": "5 ml",
+          "frequency": "Twice daily for 3 days (if cough present)",
+          "purpose": "Cough relief"
+        },
+        {
+          "name": "ORS / Warm fluids",
+          "dosage": "As needed",
+          "frequency": "Plenty of fluids throughout the day",
+          "purpose": "Hydration"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Take complete rest for 2-3 days; drink warm water, avoid cold drinks/ice‑cream; do steam inhalation twice daily; eat light, home‑cooked food; wear mask if going out.",
+          "date": "15-09-2026",
+          "doctor_name": "Dr. A. Sharma"
+        },
+        {
+          "note": "Review after 3 days. If fever >101°F persists, breathlessness, chest pain, or rash appears, visit clinic immediately.",
+          "date": "15-09-2026",
+          "doctor_name": "Dr. A. Sharma"
+        }
+      ],
+      "recommendations": [
+        "Complete rest for 2‑3 days",
+        "Drink warm water; avoid cold drinks and ice‑cream",
+        "Steam inhalation twice daily",
+        "Eat light, home‑cooked meals",
+        "Wear a mask when going out",
+        "Continue oral rehydration solution and warm fluids"
+      ],
+      "follow_up_date": "18-09-2026",
+      "emergency_flags": [
+        "Fever >101°F persisting after 3 days",
+        "Development of breathlessness",
+        "Chest pain",
+        "Appearance of rash"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-11-05T00:30:01.099864",
+    "patient_name": "Shuaib",
+    "analysis": {
+      "patient_info": {
+        "name": "Shuaib",
+        "age": "26",
+        "gender": "Male",
+        "blood_group": "B+ve"
+      },
+      "summary": "Shuaib, a 26‑year‑old male, presents with a low‑grade fever, cold, mild headache, body aches, fatigue and loss of appetite consistent with a simple viral fever and upper respiratory tract infection. Vitals are stable with a slightly elevated temperature and borderline blood pressure. He has been prescribed symptomatic treatment and advised rest, hydration, and close monitoring.",
+      "health_score": 78,
+      "test_results": [
+        {
+          "test_name": "Temperature",
+          "value": "100.2",
+          "unit": "°F",
+          "normal_range": "97‑99°F",
+          "status": "High"
+        },
+        {
+          "test_name": "Blood Pressure",
+          "value": "122/86",
+          "unit": "mmHg",
+          "normal_range": "90‑120/60‑80 mmHg",
+          "status": "High"
+        },
+        {
+          "test_name": "Pulse",
+          "value": "90",
+          "unit": "bpm",
+          "normal_range": "60‑100 bpm",
+          "status": "Normal"
+        },
+        {
+          "test_name": "SpO2",
+          "value": "96",
+          "unit": "%",
+          "normal_range": "95‑100%",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Weight",
+          "value": "67",
+          "unit": "kg",
+          "normal_range": null,
+          "status": "Normal"
+        },
+        {
+          "test_name": "Height",
+          "value": "174",
+          "unit": "cm",
+          "normal_range": null,
+          "status": "Normal"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Progression to bacterial pneumonia",
+          "risk_level": "Low",
+          "reason": "Current examination shows clear lungs and normal SpO2; however, fever persistence could indicate secondary infection."
+        },
+        {
+          "disease": "Dehydration",
+          "risk_level": "Medium",
+          "reason": "Fever and reduced oral intake may increase fluid loss; ORS is prescribed to mitigate this."
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Paracetamol 500mg",
+          "dosage": "1 tablet",
+          "frequency": "SOS if fever >100°F, max 3 tablets per day",
+          "purpose": "Antipyretic and analgesic for fever and body aches"
+        },
+        {
+          "name": "Cetirizine 10mg",
+          "dosage": "1 tablet",
+          "frequency": "Once daily at bedtime",
+          "purpose": "Antihistamine for nasal congestion and allergic symptoms"
+        },
+        {
+          "name": "Vitamin C + Zinc",
+          "dosage": "1 tablet",
+          "frequency": "Once daily after food",
+          "purpose": "Immune support"
+        },
+        {
+          "name": "Alex Cough Syrup",
+          "dosage": "5 ml",
+          "frequency": "Twice daily",
+          "purpose": "Cough suppressant"
+        },
+        {
+          "name": "Oral Rehydration Solution (ORS)",
+          "dosage": "As needed",
+          "frequency": "Regularly with warm fluids",
+          "purpose": "Maintain hydration"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Diagnosis: Simple Viral Fever with Upper Respiratory Tract Infection",
+          "date": "15-09-2026",
+          "doctor_name": "Dr. A. Sharma"
+        },
+        {
+          "note": "Patient is stable, conscious, oriented; no alarming signs on examination.",
+          "date": "15-09-2026",
+          "doctor_name": "Dr. A. Sharma"
+        }
+      ],
+      "recommendations": [
+        "Complete rest for 2‑3 days",
+        "Drink warm water; avoid cold drinks and ice‑cream",
+        "Steam inhalation twice daily",
+        "Eat light, home‑cooked food",
+        "Wear a mask if going out",
+        "Continue ORS and warm fluids"
+      ],
+      "follow_up_date": "18-09-2026",
+      "emergency_flags": [
+        "Fever >101°F persisting after 3 days",
+        "Development of breathlessness",
+        "Chest pain",
+        "Appearance of rash"
+      ]
+    }
+  }
+]

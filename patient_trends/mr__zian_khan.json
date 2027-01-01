@@ -1,0 +1,173 @@
+[
+  {
+    "timestamp": "2026-10-09T15:36:27.377754",
+    "patient_name": "Mr. Zian Khan",
+    "analysis": {
+      "patient_info": {
+        "name": "Mr. Zian Khan",
+        "age": "20 years 8 months 27 days",
+        "gender": "Male",
+        "blood_group": null
+      },
+      "summary": "The 20‑year‑old male patient underwent routine blood chemistry, coagulation studies, ESR and a 2D echocardiogram. Electrolytes and PT are within normal limits, but INR is low (1.1) and ESR is markedly elevated (44 mm/h). Cardiac evaluation shows normal right ventricular systolic pressure (25 mmHg) with no evidence of pulmonary hypertension.",
+      "health_score": 68,
+      "test_results": [
+        {
+          "test_name": "Serum Sodium (Na)",
+          "value": "139",
+          "unit": "mmol/L",
+          "normal_range": "135‑145 mmol/L",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Potassium (K)",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "normal_range": "3.6‑5.2 mmol/L",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Chloride (Cl)",
+          "value": "105",
+          "unit": "mmol/L",
+          "normal_range": "98‑107 mmol/L",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Prothrombin Time (PT)",
+          "value": "13.5",
+          "unit": "seconds",
+          "normal_range": "9.88‑13.78 seconds",
+          "status": "Normal"
+        },
+        {
+          "test_name": "International Normalized Ratio (INR)",
+          "value": "1.1",
+          "unit": null,
+          "normal_range": "2.0‑3.5 (therapeutic for anticoagulation)",
+          "status": "Low"
+        },
+        {
+          "test_name": "Erythrocyte Sedimentation Rate (ESR)",
+          "value": "44",
+          "unit": "mm/hour",
+          "normal_range": "0‑10 mm/hour",
+          "status": "High"
+        },
+        {
+          "test_name": "Right Ventricular Systolic Pressure (RVSP) – Echo",
+          "value": "25",
+          "unit": "mmHg",
+          "normal_range": "<35 mmHg",
+          "status": "Normal"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Inflammatory or infectious process",
+          "risk_level": "Medium",
+          "reason": "Elevated ESR (44 mm/h) suggests active inflammation."
+        },
+        {
+          "disease": "Thromboembolic event (if on anticoagulation)",
+          "risk_level": "Medium",
+          "reason": "INR 1.1 is below therapeutic range for anticoagulation."
+        }
+      ],
+      "medicines": [],
+      "doctor_notes": [
+        {
+          "note": "Follow‑up advise: date of next consultation and when to see consultant.",
+          "date": null,
+          "doctor_name": "Dr. Karthik M"
+        },
+        {
+          "note": "2D Echo with colour Doppler performed; RVSP 25 mmHg, no pulmonary hypertension noted.",
+          "date": "05/08/2026",
+          "doctor_name": "Dr. Karthik M"
+        }
+      ],
+      "recommendations": [
+        "Repeat INR to assess need for anticoagulation adjustment.",
+        "Investigate cause of elevated ESR (e.g., infection, autoimmune disease).",
+        "Schedule cardiology follow‑up to review echo findings."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": [
+        "Low INR if patient is on anticoagulant therapy.",
+        "Markedly elevated ESR indicating possible acute inflammation."
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-12-15T13:55:08.971390",
+    "patient_name": "Mr. ZIAN KHAN",
+    "analysis": {
+      "patient_info": {
+        "name": "Mr. ZIAN KHAN",
+        "age": "20 years 9 months 29 days",
+        "gender": "Male",
+        "blood_group": null
+      },
+      "summary": "The patient is a 20‑year‑old male with normal serum electrolytes but a reactive RPR test indicating possible syphilis infection. No medications are listed, and follow‑up testing is recommended to confirm the diagnosis.",
+      "health_score": 70,
+      "test_results": [
+        {
+          "test_name": "Serum Sodium",
+          "value": "139",
+          "unit": "mmol/L",
+          "normal_range": "135-145",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Potassium",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "normal_range": "3.5-5.1",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Chloride",
+          "value": "105",
+          "unit": "meq/L",
+          "normal_range": "98-107",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Syphilis RPR",
+          "value": "Reactive",
+          "unit": null,
+          "normal_range": "Non‑reactive",
+          "status": "High"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Syphilis",
+          "risk_level": "High",
+          "reason": "Reactive RPR test indicates active infection"
+        }
+      ],
+      "medicines": [],
+      "doctor_notes": [
+        {
+          "note": "All tests should be interpreted in conjunction with clinical history and follow‑up. Reactive RPR must be confirmed with a specific treponemal test.",
+          "date": "2026-08-05",
+          "doctor_name": "Dr. K.AMRUTH RAO"
+        },
+        {
+          "note": "Follow‑up testing is required if the card test is non‑reactive with persisting clinical symptoms.",
+          "date": "2026-08-05",
+          "doctor_name": "Dr. K.AMRUTH RAO"
+        }
+      ],
+      "recommendations": [
+        "Confirm syphilis diagnosis with a specific treponemal test (e.g., TPPA or FTA‑ABS).",
+        "Schedule a follow‑up visit in 3–5 weeks to reassess serology and clinical status.",
+        "Monitor for symptoms of secondary syphilis and counsel on safe sexual practices."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": []
+    }
+  }
+]

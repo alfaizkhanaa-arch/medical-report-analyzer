@@ -1,0 +1,401 @@
+[
+  {
+    "timestamp": "2026-09-16T11:33:28.206860",
+    "patient_name": "Sahu Ashish Khikhram",
+    "analysis": {
+      "patient_info": {
+        "name": "Sahu Ashish Khikhram",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "The patient, Sahu Ashish Khikhram, has been diagnosed with Juvenile Myoclonic Epilepsy (JME) that is drug‑resistant, along with obesity. He is currently prescribed zonisamide 100 mg and a 10 mg tablet (Frisium) and is advised to return for review in three months.",
+      "health_score": 55,
+      "test_results": [],
+      "disease_risks": [
+        {
+          "disease": "Juvenile Myoclonic Epilepsy (JME)",
+          "risk_level": "High",
+          "reason": "Prone to frequent myoclonic seizures and generalized tonic‑clonic seizures."
+        },
+        {
+          "disease": "Drug‑resistant epilepsy",
+          "risk_level": "High",
+          "reason": "Current medications have not achieved adequate seizure control."
+        },
+        {
+          "disease": "Obesity",
+          "risk_level": "Medium",
+          "reason": "Increases cardiovascular risk and may worsen seizure control."
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Zonisep",
+          "dosage": "100 mg",
+          "frequency": null,
+          "purpose": "Seizure control (JME)"
+        },
+        {
+          "name": "Frisium",
+          "dosage": "10 mg",
+          "frequency": null,
+          "purpose": "Adjunct anti‑epileptic therapy"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Diagnosis: JME, drug‑resistant epilepsy, obesity.",
+          "date": "2026-08-04",
+          "doctor_name": "Dr. Vishal Dabara"
+        },
+        {
+          "note": "Review after 3 months.",
+          "date": "2026-08-04",
+          "doctor_name": "Dr. Vishal Dabara"
+        }
+      ],
+      "recommendations": [
+        "Schedule follow‑up appointment in 3 months (approximately 2026-11-04).",
+        "Consider referral to a comprehensive epilepsy center for evaluation of refractory epilepsy.",
+        "Implement lifestyle modifications for weight reduction (diet, exercise).",
+        "Monitor seizure frequency and side‑effects of medications closely."
+      ],
+      "follow_up_date": "2026-11-04",
+      "emergency_flags": [
+        "Risk of breakthrough seizures due to drug‑resistant epilepsy.",
+        "Potential for status epilepticus if seizures are not controlled."
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-09-16T11:46:19.975988",
+    "patient_name": "Sahu Ashish Khikhram",
+    "analysis": {
+      "patient_info": {
+        "name": "Sahu Ashish Khikhram",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "The patient has Juvenile Myoclonic Epilepsy (JME) that is drug‑resistant, along with obesity. Current treatment includes Zonisep 100 mg and Frisium 10 mg, with a follow‑up planned in three months. Close monitoring is needed due to the high risk of breakthrough seizures and obesity‑related complications.",
+      "health_score": 55,
+      "test_results": [],
+      "disease_risks": [
+        {
+          "disease": "Juvenile Myoclonic Epilepsy (JME)",
+          "risk_level": "High",
+          "reason": "Prone to frequent myoclonic seizures and potential for generalized tonic‑clonic seizures."
+        },
+        {
+          "disease": "Drug‑resistant epilepsy",
+          "risk_level": "High",
+          "reason": "Limited seizure control despite medication increases risk of status epilepticus and injury."
+        },
+        {
+          "disease": "Obesity",
+          "risk_level": "Medium",
+          "reason": "Elevates risk for cardiovascular disease, diabetes, and may worsen seizure control."
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Zonisep",
+          "dosage": "100 mg",
+          "frequency": null,
+          "purpose": "Epilepsy control"
+        },
+        {
+          "name": "Frisium",
+          "dosage": "10 mg",
+          "frequency": null,
+          "purpose": "Epilepsy control"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Review after 3 months",
+          "date": "2026-08-04",
+          "doctor_name": "Dr. Vishal Dbare"
+        },
+        {
+          "note": "Consultation by Dr. Hemant Pandya, Clinical Neuro Physiologist",
+          "date": "2026-08-04",
+          "doctor_name": "Dr. Hemant Pandya"
+        }
+      ],
+      "recommendations": [
+        "Maintain regular follow‑up every 3 months or sooner if seizures increase.",
+        "Implement weight‑management strategies (diet, exercise) to address obesity.",
+        "Consider referral to a specialized epilepsy center for possible alternative therapies (e.g., ketogenic diet, VNS, or epilepsy surgery).",
+        "Educate patient and family on seizure first‑aid and safety precautions."
+      ],
+      "follow_up_date": "2026-11-04",
+      "emergency_flags": [
+        "High risk of breakthrough or status epilepticus due to drug‑resistant epilepsy",
+        "Obesity‑related cardiovascular and metabolic complications"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-09-16T12:00:51.608756",
+    "patient_name": "Sahu Ashish Khikhram",
+    "analysis": {
+      "patient_info": {
+        "name": "Sahu Ashish Khikhram",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "The patient is diagnosed with Juvenile Myoclonic Epilepsy (drug‑resistant) and obesity. Current treatment includes Zonisep 100 mg and an additional antiepileptic tablet (Frisium 10 mg). A follow‑up is scheduled in three months.",
+      "health_score": 45,
+      "test_results": [],
+      "disease_risks": [
+        {
+          "disease": "Epilepsy (drug‑resistant)",
+          "risk_level": "High",
+          "reason": "History of seizures and resistance to current medication"
+        },
+        {
+          "disease": "Obesity",
+          "risk_level": "Medium",
+          "reason": "Increases risk for cardiovascular disease, diabetes, and may worsen seizure control"
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Zonisep",
+          "dosage": "100 mg",
+          "frequency": "once daily",
+          "purpose": "Seizure control (Juvenile Myoclonic Epilepsy)"
+        },
+        {
+          "name": "Frisium",
+          "dosage": "10 mg",
+          "frequency": "once daily",
+          "purpose": "Adjunct antiepileptic therapy"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Review after 3 months.",
+          "date": "04/08/2026",
+          "doctor_name": "Dr. Neeraj Bahetl"
+        }
+      ],
+      "recommendations": [
+        "Schedule follow‑up appointment in 3 months (approximately 04/11/2026).",
+        "Implement weight‑loss strategies (diet, exercise, possible referral to nutritionist).",
+        "Consider referral to epilepsy surgery or alternative pharmacologic options due to drug resistance.",
+        "Monitor seizure frequency and side effects of medications."
+      ],
+      "follow_up_date": "2026-11-04",
+      "emergency_flags": [
+        "Drug‑resistant epilepsy with risk of breakthrough seizures",
+        "Obesity increasing cardiovascular risk"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-09-16T12:14:52.796078",
+    "patient_name": "SAHU ASHISH KHIKHRAM",
+    "analysis": {
+      "patient_info": {
+        "name": "SAHU ASHISH KHIKHRAM",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "The patient is diagnosed with Juvenile Myoclonic Epilepsy (JME) that is drug‑resistant, along with obesity. Current treatment includes Zonisep 100 mg and a 10 mg tablet of an unspecified antiepileptic (Frisium). A follow‑up review is scheduled in three months.",
+      "health_score": 45,
+      "test_results": [],
+      "disease_risks": [
+        {
+          "disease": "Juvenile Myoclonic Epilepsy (drug‑resistant)",
+          "risk_level": "High",
+          "reason": "Persistent seizures despite medication increase risk of injury and status epilepticus."
+        },
+        {
+          "disease": "Obesity",
+          "risk_level": "Medium",
+          "reason": "Elevated risk for cardiovascular disease, diabetes, and worsened seizure control."
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Zonisep",
+          "dosage": "100 mg",
+          "frequency": null,
+          "purpose": "Antiepileptic"
+        },
+        {
+          "name": "Frisium",
+          "dosage": "10 mg",
+          "frequency": null,
+          "purpose": "Antiepileptic (unspecified formulation)"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Review after 3 months",
+          "date": "2026-08-04",
+          "doctor_name": "Dr. Vishal DabaRe"
+        }
+      ],
+      "recommendations": [
+        "Continue current antiepileptic regimen and monitor seizure frequency.",
+        "Implement weight‑loss strategies (diet, exercise, possible referral to nutritionist).",
+        "Consider referral to an epilepsy surgery center given drug‑resistance.",
+        "Schedule follow‑up appointment in three months."
+      ],
+      "follow_up_date": "2026-11-04",
+      "emergency_flags": [
+        "Drug‑resistant epilepsy – risk of status epilepticus",
+        "Obesity – increased cardiovascular risk"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-09-21T10:57:43.807110",
+    "patient_name": "Sahu Ashish Khikhram",
+    "analysis": {
+      "patient_info": {
+        "name": "Sahu Ashish Khikhram",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "The patient has Juvenile Myoclonic Epilepsy that is drug‑resistant, accompanied by obesity. Current treatment includes zonisamide 100 mg and a second antiepileptic (Frisium) 10 mg, with a follow‑up planned in three months.",
+      "health_score": 45,
+      "test_results": [],
+      "disease_risks": [
+        {
+          "disease": "Juvenile Myoclonic Epilepsy (JME)",
+          "risk_level": "Medium",
+          "reason": "Chronic epilepsy with risk of breakthrough seizures, especially if drug‑resistant."
+        },
+        {
+          "disease": "Drug‑resistant epilepsy",
+          "risk_level": "High",
+          "reason": "Increased likelihood of uncontrolled seizures and status epilepticus."
+        },
+        {
+          "disease": "Obesity",
+          "risk_level": "High",
+          "reason": "Elevated risk for cardiovascular disease, diabetes, and worsened seizure control."
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Zonisep",
+          "dosage": "100 mg",
+          "frequency": "once daily",
+          "purpose": "Seizure control (JME)"
+        },
+        {
+          "name": "Frisium",
+          "dosage": "10 mg",
+          "frequency": "once daily",
+          "purpose": "Adjunct antiepileptic therapy"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Diagnosis: JME, drug‑resistant epilepsy, obesity. Review after 3 months.",
+          "date": "04/08/2026",
+          "doctor_name": "Dr. Vishal DabaRe"
+        },
+        {
+          "note": "Neurophysiology assessment performed.",
+          "date": "04/08/2026",
+          "doctor_name": "Dr. Hemant Pandya"
+        }
+      ],
+      "recommendations": [
+        "Schedule follow‑up appointment in three months (approximately 04/11/2026).",
+        "Implement weight‑loss program with diet and exercise counseling.",
+        "Consider referral to epilepsy surgery evaluation given drug resistance.",
+        "Monitor seizure frequency and side‑effects of medications.",
+        "Educate patient and family on seizure first‑aid and emergency plan."
+      ],
+      "follow_up_date": "2026-11-04",
+      "emergency_flags": [
+        "Drug‑resistant epilepsy with risk of status epilepticus",
+        "Obesity‑related cardiovascular and metabolic complications"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-09-21T11:04:46.491751",
+    "patient_name": "SAHU ASHISH KHIKHRAM",
+    "analysis": {
+      "patient_info": {
+        "name": "SAHU ASHISH KHIKHRAM",
+        "age": null,
+        "gender": null,
+        "blood_group": null
+      },
+      "summary": "The patient is diagnosed with Juvenile Myoclonic Epilepsy (JME) that is drug‑resistant, along with obesity. Current treatment includes zonisamide 100 mg and a second antiepileptic medication (Frisium 10 mg). A follow‑up review is scheduled in three months.",
+      "health_score": 55,
+      "test_results": [],
+      "disease_risks": [
+        {
+          "disease": "Drug‑resistant epilepsy",
+          "risk_level": "High",
+          "reason": "Increased likelihood of breakthrough seizures and status epilepticus."
+        },
+        {
+          "disease": "Obesity",
+          "risk_level": "Medium",
+          "reason": "Elevated risk for cardiovascular, metabolic, and surgical complications."
+        },
+        {
+          "disease": "Juvenile Myoclonic Epilepsy (JME)",
+          "risk_level": "Medium",
+          "reason": "Typical risk of myoclonic jerks and generalized tonic‑clonic seizures, especially with poor seizure control."
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Zonisep",
+          "dosage": "100 mg",
+          "frequency": "once daily",
+          "purpose": "Seizure control (JME)"
+        },
+        {
+          "name": "Frisium",
+          "dosage": "10 mg",
+          "frequency": "once daily",
+          "purpose": "Adjunct antiepileptic therapy"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Diagnosis: JME, drug‑resistant epilepsy, obesity. Review after 3 months.",
+          "date": "2026-08-04",
+          "doctor_name": "Dr. Neeraj Bahetl"
+        },
+        {
+          "note": "Consultant in Neurosurgery & Epilepsy Surgery.",
+          "date": null,
+          "doctor_name": "Dr. Vishal Daba"
+        },
+        {
+          "note": "Clinical Neuro Physiologist.",
+          "date": null,
+          "doctor_name": "Dr. Hemant Pandya"
+        }
+      ],
+      "recommendations": [
+        "Continue current antiepileptic regimen and monitor seizure frequency.",
+        "Implement weight‑management strategies (diet, exercise, possible referral to nutritionist).",
+        "Schedule a follow‑up appointment in three months to reassess seizure control and obesity management."
+      ],
+      "follow_up_date": "2026-11-04",
+      "emergency_flags": [
+        "Drug‑resistant epilepsy with risk of breakthrough seizures",
+        "Obesity increasing cardiovascular and metabolic risk"
+      ]
+    }
+  }
+]

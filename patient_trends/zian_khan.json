@@ -1,0 +1,467 @@
+[
+  {
+    "timestamp": "2026-09-28T13:40:26.622684",
+    "patient_name": "Zian Khan",
+    "analysis": {
+      "patient_info": {
+        "name": "Zian Khan",
+        "age": "20 years 9 months 29 days",
+        "gender": "Male",
+        "blood_group": null
+      },
+      "summary": "The patient, a 20‑year‑old male, was diagnosed with a simple viral fever and upper respiratory tract infection. Vital signs were stable and laboratory electrolytes (Na, K, Cl) are within normal limits. Symptomatic treatment and supportive care were prescribed.",
+      "health_score": 80,
+      "test_results": [
+        {
+          "test_name": "Serum Sodium (Na)",
+          "value": "139",
+          "unit": "mmol/L",
+          "normal_range": "135-145",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Potassium (K)",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "normal_range": "3.6-5.2",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Chloride (Cl)",
+          "value": "105",
+          "unit": "meq/L",
+          "normal_range": "98-107",
+          "status": "Normal"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Viral Fever / Upper Respiratory Tract Infection",
+          "risk_level": "Low",
+          "reason": "Current symptoms are mild, vitals stable, and laboratory values normal; however, monitoring is needed for fever >101°F, breathlessness, chest pain, or rash."
+        }
+      ],
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "dosage": "500 mg tablet",
+          "frequency": "as needed for fever, max 3 tablets per day",
+          "purpose": "Antipyretic / analgesic"
+        },
+        {
+          "name": "Cetirizine",
+          "dosage": "10 mg tablet",
+          "frequency": "once daily at bedtime",
+          "purpose": "Antihistamine for allergic symptoms"
+        },
+        {
+          "name": "Vitamin C + Zinc",
+          "dosage": "1 tablet",
+          "frequency": "once daily after food",
+          "purpose": "Immune support"
+        },
+        {
+          "name": "Alex Cough Syrup",
+          "dosage": "5 ml",
+          "frequency": "twice daily",
+          "purpose": "Cough relief"
+        },
+        {
+          "name": "Oral Rehydration Solution (ORS)",
+          "dosage": "as needed, plenty of warm fluids",
+          "frequency": "continuous",
+          "purpose": "Hydration"
+        }
+      ],
+      "doctor_notes": [
+        {
+          "note": "Diagnosis: Simple Viral Fever with Upper Respiratory Tract Infection.",
+          "date": "2026-08-05",
+          "doctor_name": "Dr. K. Amruth Rao"
+        },
+        {
+          "note": "General advice: complete rest, warm fluids, steam inhalation, light home‑cooked meals, avoid cold drinks/ice‑cream, wear mask when outside.",
+          "date": "2026-09-15",
+          "doctor_name": "Dr. A. Sharma"
+        }
+      ],
+      "recommendations": [
+        "Take complete rest for 2‑3 days",
+        "Drink warm water; avoid cold drinks and ice‑cream",
+        "Perform steam inhalation twice daily",
+        "Eat light, home‑cooked food",
+        "Wear a mask if you need to go out"
+      ],
+      "follow_up_date": "2026-09-18",
+      "emergency_flags": [
+        "Fever >101°F persisting",
+        "Breathlessness",
+        "Chest pain",
+        "Rash"
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-09-30T15:07:51.525298",
+    "patient_name": "Zian Khan",
+    "analysis": {
+      "patient_info": {
+        "name": "Zian Khan",
+        "age": "20 years 9 months 29 days",
+        "gender": "Male",
+        "blood_group": null
+      },
+      "summary": "The patient is a 20‑year‑old male with normal electrolyte values (Na 139 mmol/L, K 4.3 mmol/L, Cl 105 mmol/L). A rapid syphilis screening test (RPR/Modified TPHA) returned reactive, indicating a current syphilis infection that requires confirmatory testing and treatment.",
+      "health_score": 68,
+      "test_results": [
+        {
+          "test_name": "Serum Sodium (Na)",
+          "value": "139",
+          "unit": "mmol/L",
+          "normal_range": "135-145",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Potassium (K)",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "normal_range": "3.6-5.2",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Chloride (Cl)",
+          "value": "105",
+          "unit": "meq/L",
+          "normal_range": "98-107",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Syphilis Rapid Plasma Reagin (RPR) / Modified TPHA",
+          "value": "Reactive",
+          "unit": null,
+          "normal_range": "Non‑reactive",
+          "status": "High"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Syphilis",
+          "risk_level": "High",
+          "reason": "Reactive screening test indicates active infection; requires confirmatory testing and treatment."
+        }
+      ],
+      "medicines": [],
+      "doctor_notes": [
+        {
+          "note": "All reactive syphilis samples should be confirmed with a specific treponemal test. Clinical correlation and follow‑up are essential.",
+          "date": "05/08/2026",
+          "doctor_name": "Dr. K. Amruth Rao"
+        },
+        {
+          "note": "Follow‑up advise: schedule next consultation and see consultant as needed.",
+          "date": null,
+          "doctor_name": null
+        }
+      ],
+      "recommendations": [
+        "Obtain confirmatory treponemal test (e.g., TPPA or FTA‑ABS) for syphilis.",
+        "Initiate appropriate antibiotic therapy for syphilis after confirmation.",
+        "Monitor clinical symptoms and repeat serology as per guidelines.",
+        "Maintain routine health check‑ups; electrolytes are within normal limits."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": [
+        "Reactive syphilis test – requires prompt confirmatory testing and treatment."
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-10-16T13:01:53.797436",
+    "patient_name": "Zian Khan",
+    "analysis": {
+      "patient_info": {
+        "name": "Zian Khan",
+        "age": "20 years 9 months 29 days",
+        "gender": "Male",
+        "blood_group": null
+      },
+      "summary": "The 20‑year‑old male patient has normal serum electrolytes (Na 139 mmol/L, K 4.3 mmol/L, Cl 105 mmol/L) but a reactive rapid plasma reagin (RPR) test indicating active syphilis infection. No medications were prescribed in this report; follow‑up and confirmatory testing are recommended.",
+      "health_score": 68,
+      "test_results": [
+        {
+          "test_name": "Serum Sodium (Na)",
+          "value": "139",
+          "unit": "mmol/L",
+          "normal_range": "135-145",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Potassium (K)",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "normal_range": "3.6-5.2",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Chloride (Cl)",
+          "value": "105",
+          "unit": "mmol/L",
+          "normal_range": "98-107",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Rapid Plasma Reagin (RPR) for Syphilis",
+          "value": "Reactive",
+          "unit": null,
+          "normal_range": "Non‑reactive",
+          "status": "High"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Syphilis",
+          "risk_level": "High",
+          "reason": "Reactive RPR test indicates active infection; requires confirmatory testing and treatment."
+        }
+      ],
+      "medicines": [],
+      "doctor_notes": [
+        {
+          "note": "All reactive samples should be confirmed by a specific treponemal test; clinical correlation and follow‑up are required.",
+          "date": "05/08/2026",
+          "doctor_name": "Dr. K. Amruth Rao"
+        },
+        {
+          "note": "Follow‑up advise: date of next consultation and when to see consultant.",
+          "date": "05/08/2026",
+          "doctor_name": "Dr. K. Amruth Rao"
+        }
+      ],
+      "recommendations": [
+        "Obtain a confirmatory treponemal test (e.g., TPHA or FTA‑ABS) for syphilis.",
+        "Initiate appropriate antibiotic therapy for syphilis per guidelines after confirmation.",
+        "Schedule follow‑up appointment to review confirmatory test results and treatment response."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": [
+        "Reactive syphilis test requires prompt confirmatory testing and treatment."
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-10-16T15:02:54.934841",
+    "patient_name": "Zian Khan",
+    "analysis": {
+      "patient_info": {
+        "name": "Zian Khan",
+        "age": "20 years 9 months 29 days",
+        "gender": "Male",
+        "blood_group": null
+      },
+      "summary": "The patient is a 20‑year‑old male with normal electrolyte values (Na 139 mmol/L, K 4.3 mmol/L, Cl 105 mmol/L). A rapid syphilis screening test (RPR/Modified TPHA) returned reactive, indicating a current syphilis infection that requires confirmatory testing and treatment.",
+      "health_score": 70,
+      "test_results": [
+        {
+          "test_name": "Serum Sodium (Na)",
+          "value": "139",
+          "unit": "mmol/L",
+          "normal_range": "135-145",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Potassium (K)",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "normal_range": "3.6-5.2",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Chloride (Cl)",
+          "value": "105",
+          "unit": "meq/L",
+          "normal_range": "98-107",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Syphilis Rapid Plasma Reagin (RPR) / Modified TPHA",
+          "value": "Reactive",
+          "unit": null,
+          "normal_range": "Non‑reactive",
+          "status": "High"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Syphilis",
+          "risk_level": "High",
+          "reason": "Reactive screening test indicates active infection; requires confirmatory testing and treatment."
+        }
+      ],
+      "medicines": [],
+      "doctor_notes": [
+        {
+          "note": "All reactive syphilis samples should be confirmed with a specific treponemal test. Clinical correlation and follow‑up are required.",
+          "date": "05/08/2026",
+          "doctor_name": "Dr. K. Amruth Rao"
+        },
+        {
+          "note": "Follow‑up advise: schedule next consultation and see consultant as needed.",
+          "date": "05/08/2026",
+          "doctor_name": "Dr. K. Amruth Rao"
+        }
+      ],
+      "recommendations": [
+        "Obtain confirmatory treponemal test (e.g., TPPA or FTA‑ABS) for syphilis.",
+        "Begin appropriate antibiotic therapy for syphilis after confirmation.",
+        "Monitor clinical symptoms and repeat serology as per guidelines."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": [
+        "Positive syphilis screening requires prompt confirmatory testing and treatment."
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-11-05T10:52:41.604284",
+    "patient_name": "Zian Khan",
+    "analysis": {
+      "patient_info": {
+        "name": "Zian Khan",
+        "age": "20 years 9 months 29 days",
+        "gender": "Male",
+        "blood_group": null
+      },
+      "summary": "The patient is a 20‑year‑old male who underwent routine blood chemistry and a syphilis screening. Electrolytes (Na, K, Cl) are within normal limits, but the rapid plasma reagin (RPR) test for syphilis is reactive, indicating a current infection.",
+      "health_score": 68,
+      "test_results": [
+        {
+          "test_name": "Serum Sodium (Na)",
+          "value": "139",
+          "unit": "mmol/L",
+          "normal_range": "135-145",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Potassium (K)",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "normal_range": "3.6-5.2",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Chloride (Cl)",
+          "value": "105",
+          "unit": "mmol/L",
+          "normal_range": "98-107",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Syphilis Rapid Plasma Reagin (RPR) Test",
+          "value": "Reactive",
+          "unit": null,
+          "normal_range": "Non‑reactive",
+          "status": "High"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Syphilis infection",
+          "risk_level": "High",
+          "reason": "Reactive RPR screening test indicates active infection; requires confirmatory testing and treatment."
+        }
+      ],
+      "medicines": [],
+      "doctor_notes": [
+        {
+          "note": "All reactive samples should be confirmed with a specific treponemal test. Clinical correlation and follow‑up are required.",
+          "date": "05/08/2026",
+          "doctor_name": "Dr. K. Amruth Rao"
+        }
+      ],
+      "recommendations": [
+        "Obtain confirmatory treponemal test (e.g., TPHA or FTA‑ABS) for syphilis.",
+        "Initiate appropriate antibiotic therapy for syphilis if confirmatory test is positive.",
+        "Monitor electrolytes if clinically indicated.",
+        "Schedule follow‑up consultation to review confirmatory results and treatment response."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": [
+        "Reactive syphilis screening test – requires prompt confirmatory testing and treatment."
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-12-15T12:12:09.477667",
+    "patient_name": "Zian Khan",
+    "analysis": {
+      "patient_info": {
+        "name": "Zian Khan",
+        "age": "20 years 9 months 29 days",
+        "gender": "Male",
+        "blood_group": null
+      },
+      "summary": "The patient is a 20‑year‑old male who underwent routine blood chemistry and a rapid plasma reagin (RPR) test for syphilis. Electrolytes are within normal limits, but the RPR test is reactive, indicating a likely syphilis infection that requires confirmatory testing and treatment.",
+      "health_score": 70,
+      "test_results": [
+        {
+          "test_name": "Serum Sodium",
+          "value": "139",
+          "unit": "mmol/L",
+          "normal_range": "135-145",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Potassium",
+          "value": "4.3",
+          "unit": "mmol/L",
+          "normal_range": "3.6-5.2",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Serum Chloride",
+          "value": "105",
+          "unit": "meq/L",
+          "normal_range": "98-107",
+          "status": "Normal"
+        },
+        {
+          "test_name": "Syphilis Rapid Plasma Reagin (RPR)",
+          "value": "Reactive",
+          "unit": null,
+          "normal_range": "Non‑reactive",
+          "status": "High"
+        }
+      ],
+      "disease_risks": [
+        {
+          "disease": "Syphilis",
+          "risk_level": "High",
+          "reason": "Reactive RPR test indicates current infection; requires confirmatory treponemal testing and treatment."
+        }
+      ],
+      "medicines": [],
+      "doctor_notes": [
+        {
+          "note": "All reactive samples should be confirmed with a specific treponemal test. Follow‑up testing is required if the card test is non‑reactive with persisting clinical suspicion.",
+          "date": "2026-08-05",
+          "doctor_name": "Dr. K. Amruth Rao"
+        },
+        {
+          "note": "Follow‑up advise: schedule next consultation and see the consultant for further management.",
+          "date": null,
+          "doctor_name": "Dr. Karthik M"
+        }
+      ],
+      "recommendations": [
+        "Obtain a confirmatory treponemal test (e.g., TPHA or FTA‑ABS) for syphilis.",
+        "If confirmed, initiate appropriate antibiotic therapy (e.g., benzathine penicillin G).",
+        "Re‑check serology after treatment to ensure seroconversion.",
+        "Maintain routine health monitoring; electrolytes are normal."
+      ],
+      "follow_up_date": null,
+      "emergency_flags": [
+        "Reactive syphilis test – requires prompt confirmatory testing and treatment."
+      ]
+    }
+  }
+]
